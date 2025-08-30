@@ -13,16 +13,7 @@ Streamlit
  – Interactive web app
 pydub
  – Audio merging and processing
- Project Structure:
- .
-├── chunks/                # Text chunks (chunk_1.txt, chunk_2.txt, …)
-├── audio_chunks/          # Generated audio chunks
-├── my_voice.wav           # Voice sample (used for cloning)
-├── life3.0 audiobook.wav  # Final merged audiobook
-├── audiobook_generate_coqui.py   # Generate audiobook script
-├── merge_audio.py                 # Merge audio chunks
-├── app.py                          # Streamlit web app
-└── requirements.txt                # Dependencies
+ 
 Generate audiobook:
 python audiobook_generate_coqui.py
 python merge_audio.py
